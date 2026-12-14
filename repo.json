@@ -1,0 +1,16 @@
+[
+  {
+    "Author": "Recondite-Rune",
+    "Name": "Estate Notes",
+    "InternalName": "EstateNotes",
+    "AssemblyVersion": "0.2.2.0",
+    "Punchline": "Label your estate teleports.",
+    "Description": "Right-click estate teleports to give them your own names.",
+    "Tags": ["housing", "teleport", "notes"],
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/Recondite-Rune/Estate-Notes-FFXIV",
+    "DownloadLinkInstall": "https://github.com/Recondite-Rune/Estate-Notes-FFXIV/releases/download/v0.2.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Recondite-Rune/Estate-Notes-FFXIV/releases/download/v0.2.2/latest.zip"
+  }
+]
